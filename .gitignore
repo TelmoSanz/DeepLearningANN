@@ -1,5 +1,7 @@
 venv/
+logs/
 
 scaler.pkl
 label_encoder_gender.pkl
 onehot_encoder_geo.pkl
+model.h5
