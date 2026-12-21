@@ -1,5 +1,6 @@
 venv/
 logs/
+.vscode/
 
 scaler.pkl
 label_encoder_gender.pkl
